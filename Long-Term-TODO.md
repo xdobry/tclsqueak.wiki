@@ -19,6 +19,7 @@
 
 # Internal Improvements
 * Object browser. display variable content as dict and list (based on array browser)
+* Workspaces should behave like small text editor (adapt menu names) and display file name in title. If file is present show also if the file is modified and need change 
 
 # Expected Functionality
 
@@ -30,6 +31,8 @@
   ** better auto completion (tk windows options and values)
   ** tip display with help functionality
 * Show better the {} [] "" Errors and suggest corrections
+* Safe IDE state (opened windows, loaded components) and reload on start, always open component browser
+* show puts output in transcript but mark them in different color (if console is not available). Add it as configuration
 
 # Beginner Functionality
 
