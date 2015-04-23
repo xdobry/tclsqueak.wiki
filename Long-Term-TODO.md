@@ -6,10 +6,16 @@
 
 ## Add Tool bars
 
-* New 
-* Safe
-* Next/Pref Last Edited
+* New (Component, Class, Method, Script Editor, TkWindow)
+* Save
+* ? Save All
+* Next/Prev Last Edited
 * Search
+* Add Toolbar to (Script Editor) 
+** Check
+** Open
+** Save
+** Choose Interpreter (Create New One)
 
 ## Singe Main Window based on Component Browser
 
@@ -30,8 +36,8 @@
   ** correct errors
   ** better auto completion (tk windows options and values)
   ** tip display with help functionality
-* Show better the {} [] "" Errors and suggest corrections
-* Safe IDE state (opened windows, loaded components) and reload on start, always open component browser
+* (**Done**) Show better the {} [] "" Errors and suggest corrections
+* (**Done**) Save IDE state (opened windows, loaded components) and reload on start, always open component browser
 * show puts output in transcript but mark them in different color (if console is not available). Add it as configuration
 
 # Beginner Functionality
