@@ -12,10 +12,10 @@
 * Next/Prev Last Edited
 * Search
 * Add Toolbar to (Script Editor) 
-** Check
-** Open
-** Save
-** Choose Interpreter (Create New One)
+  * Check
+  * Open
+  * Save
+  * Choose Interpreter (Create New One)
 
 ## Singe Main Window based on Component Browser
 
@@ -25,7 +25,7 @@
 
 # Internal Improvements
 * Object browser. display variable content as dict and list (based on array browser)
-* Workspaces should behave like small text editor (adapt menu names) and display file name in title. If file is present show also if the file is modified and need change 
+* Workspaces should behave like small text editor (adapt menu names) and display file name in title. If file is present show also if the file is modified and need change. It is so but there is also Result Browser. Rename Workspace to "Script Editor".
 
 # Expected Functionality
 
