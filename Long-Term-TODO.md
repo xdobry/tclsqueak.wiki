@@ -6,7 +6,7 @@
 
 ## Add Tool bars
 
-* New (Component, Class, Method, Script Editor, TkWindow)
+* New (Component, Class, Method, Script Editor, TkWindow, XOTcl Unit Test)
 * Save
 * ? Save All
 * Next/Prev Last Edited
@@ -16,18 +16,20 @@
   * Open
   * Save
   * Choose Interpreter (Create New One)
+* In Class View On Class (if unit class - run unit test) if browser open it.
 
 ## Singe Main Window based on Component Browser
 
-* Add Tabs (like browser). Do not create new tab on each display (only if code was changed)
-* Display Search Result directly in Component Browser (Right from Code)
-* Hierarchy Browser (?)
+* (**Done**) Add Tabs (like browser). Do not create new tab on each display (only if code was changed)
+* (**Done**) Display Search Result directly in Component Browser (Right from Code)
+* Hierarchy Browser (?) Follow eclipse convention (Subtype Hierarchy, Supertype Hierarchy) - display change button
+* Display Search Result and Heirarchy in notebook
 
 # Internal Improvements
 
 * Object browser. display variable content as dict and list (based on array browser)
 * Workspaces should behave like small text editor (adapt menu names) and display file name in title. If file is present show also if the file is modified and need change. It is so but there is also Result Browser. Rename Workspace to "Script Editor".
-* The separated comment window is almost not used (only comment probably never). Butter to show comment as tcl comment (lines with #). But still safe them in separate field. Also there is no indication in method view if the method has comment or not. Small problems by editing (what was changed, comment, body or both)
+* The separated comment window is almost not used (only comment probably never). Butter to show comment as tcl comment (lines with #). But still save them in separate field. Also there is no indication in method view if the method has comment or not. Small problems by editing (what was changed, comment, body or both)
 * Show more visual hints for method (overwritten, last changed, with comment, public/private, author)
 * Refresh Button (for object browser)
 
