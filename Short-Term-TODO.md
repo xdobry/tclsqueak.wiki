@@ -1,4 +1,4 @@
-# Safe Class body version like method body
+# (Done) Safe Class body version like method body
 
 class definition in method damit die änderungen versionier sind
 
@@ -32,7 +32,7 @@ Erstmal nur klassen
 * Import
 * Load
 
-# Support for Namespaces
+# (Done) Support for Namespaces
 
 ###Grundliegendes
 * eine componente hat ein namespace (dann kann man keine namespace bei procs group definieren)
