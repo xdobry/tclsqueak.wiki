@@ -65,7 +65,7 @@ Idee alles arbeitet intern mit vollen namen.
 - GUI Autocompletion muss angepasst werden
 - Wie funktioniert dann namespace browser
 
-## Adapt datetime handling for sqlite3
+## (Done) Adapt datetime handling for sqlite3
 
 * column type DATETIME
 * NOW is datetime('now')
