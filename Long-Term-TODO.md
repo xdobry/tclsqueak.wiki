@@ -33,6 +33,12 @@
 * Show more visual hints for method (overwritten, last changed, with comment, public/private, author)
 *  (**Done**) Refresh Button (for object browser)
 
+# Improve version control ui (dialogs)
+
+* show information in tree view as table with columns for date, author and versioned status
+* add caption label about introspected object
+* rename functions to much git or svn naming (tag, revision, branch ....)
+
 # Expected Functionality
 
 * Import from Source (Need to import every Project in source)
