@@ -26,11 +26,28 @@ more like git branch description (or just branch name).
 I am not full happy with this terminology.
 I can image to rename some menuitems
 
-Rename Edition to Revision
-Rename Version to Tag
-Rename Info to Revision Properties (Or Revision Description)
+* Rename Edition to Revision
+* Rename Version to Tag (or Release)
+* Rename Info to Revision Properties (Or Revision Description)
 
 First menu items can have double naming
+
+Other terminology
+
+* Revision control, version control
+* Branch
+* Tag
+* Revert
+* Change
+* Working Copy
+* Commit
+* Check out
+* Trunk
+* Derived Revision
+* Baseline
+* Label
+* Tag
+* Release
 
 ## Structure
 
