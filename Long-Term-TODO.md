@@ -10,8 +10,8 @@
 *  (**Done**) Save
 * ? Save All
 * (**Done**) Next/Prev Last Edited
-* Search
-* Add Toolbar to (Script Editor) 
+* (**Done**) Search
+* (**Done**) Add Toolbar to (Script Editor) 
   * Check
   * Open
   * Save
@@ -38,6 +38,8 @@
 * show information in tree view as table with columns for date, author and versioned status
 * add caption label about introspected object
 * rename functions to much git or svn naming (tag, revision, branch ....)
+* "info" is more edition note or edition properties
+* split labeling of edition and version numbers (do not use the brackets)
 
 # Expected Functionality
 
@@ -51,6 +53,7 @@
 * (**Done**) Show better the {} [] "" Errors and suggest corrections
 * (**Done**) Save IDE state (opened windows, loaded components) and reload on start, always open component browser
 * show puts output in transcript but mark them in different color (if console is not available). Add it as configuration
+* Support for private methods (TclOO), catagory (make private, public), show in view (as color or column)
 
 # Beginner Functionality
 
