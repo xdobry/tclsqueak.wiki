@@ -37,7 +37,7 @@
 
 * show information in tree view as table with columns for date, author and versioned status
 * add caption label about introspected object
-* rename functions to much git or svn naming (tag, revision, branch ....)
+* rename functions to much git or svn naming (tag, revision, branch ....) [[TclSqueak build in revision control]]
 * "info" is more edition note or edition properties
 * split labeling of edition and version numbers (do not use the brackets)
 
