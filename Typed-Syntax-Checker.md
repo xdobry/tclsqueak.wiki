@@ -1,5 +1,3 @@
-# Needed Functionality
-
 ## Checking nested named objects
 
 for XOTcl
@@ -26,3 +24,5 @@ The same for TclOO
     oo::define A method useObject {} {
          b foo
     }
+
+It is done by registering the class related variable of type **subobject**
