@@ -20,6 +20,7 @@
  * variable referenced object (method completion)
  * result based object [...] method
  * nested objects
+* support additional repos in script editor (for example vivado or expect)
 
 ## Design
 
