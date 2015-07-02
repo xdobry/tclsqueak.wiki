@@ -7,7 +7,7 @@
 ## Add Tool bars
 
 * Add Toolbar to (Script Editor) 
-  * Choose Interpreter (Create New One)
+* Choose Interpreter (Create New One)
 * In Class View On Class (if unit class - run unit test) if browser open it.
 
 
@@ -19,7 +19,6 @@
 
 * show information in tree view as table with columns for date, author and versioned status
 * add caption label about introspected object
-* rename functions to much git or svn naming (tag, revision, branch ....) [[TclSqueak build in revision control]]
 * "info" is more edition note or edition properties
 * split labeling of edition and version numbers (do not use the brackets)
 
@@ -29,9 +28,9 @@
 * Export to Exe (use tclkit)
 * Integrated Help (Tcl, Tk, XOTcl). Idee: Use tcl wiki but on sqlite. 
 * Coding support
-  ** correct errors
-  ** better auto completion (tk windows options and values)
-  ** tip display with help functionality
+  * correct errors
+  * better auto completion (tk windows options and values)
+  * tip display with help functionality
 * show puts output in transcript but mark them in different color (if console is not available). Add it as configuration
 * Support for private methods (TclOO), catagory (make private, public), show in view (as color or column)
 
