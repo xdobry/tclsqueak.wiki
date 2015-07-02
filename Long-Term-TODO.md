@@ -6,32 +6,14 @@
 
 ## Add Tool bars
 
-*  (**Done**) New (Component, Class, Method, Script Editor, TkWindow, XOTcl Unit Test)
-*  (**Done**) Save
-* ? Save All
-* (**Done**) Next/Prev Last Edited
-* (**Done**) Search
-* (**Done**) Add Toolbar to (Script Editor) 
-  * Check
-  * Open
-  * Save
+* Add Toolbar to (Script Editor) 
   * Choose Interpreter (Create New One)
 * In Class View On Class (if unit class - run unit test) if browser open it.
 
-## Singe Main Window based on Component Browser
-
-* (**Done**) Add Tabs (like browser). Do not create new tab on each display (only if code was changed)
-* (**Done**) Display Search Result directly in Component Browser (Right from Code)
-* (**Done**) Hierarchy Browser (?) Follow eclipse convention (Subtype Hierarchy, Supertype Hierarchy) - display change button
-* (**Done**) Display Search Result and Hierarchy in notebook
 
 # Internal Improvements
 
-*  (**Done**) Object browser. display variable content as dict and list (based on array browser)
-*  (**Done**) Workspaces should behave like small text editor (adapt menu names) and display file name in title. If file is present show also if the file is modified and need change. It is so but there is also Result Browser. Rename Workspace to "Script Editor".
-*  (**Done**) The separated comment window is almost not used (only comment probably never). Butter to show comment as tcl comment (lines with #). But still save them in separate field. Also there is no indication in method view if the method has comment or not. Small problems by editing (what was changed, comment, body or both)
 * Show more visual hints for method (overwritten, last changed, with comment, public/private, author)
-*  (**Done**) Refresh Button (for object browser)
 
 # Improve version control ui (dialogs)
 
@@ -50,8 +32,6 @@
   ** correct errors
   ** better auto completion (tk windows options and values)
   ** tip display with help functionality
-* (**Done**) Show better the {} [] "" Errors and suggest corrections
-* (**Done**) Save IDE state (opened windows, loaded components) and reload on start, always open component browser
 * show puts output in transcript but mark them in different color (if console is not available). Add it as configuration
 * Support for private methods (TclOO), catagory (make private, public), show in view (as color or column)
 
@@ -66,3 +46,9 @@
 * Support of tcl test framework (Test Like Method, Class is test Suite)
 * Support of next scripting framework
 * Support git repository (import, export, sync), check in, update, pull, push
+
+# Improve performance of Syntax Checker
+
+* Use C-Coded parser (there are 2 interesting projects for it)
+  * https://github.com/noyesno/parsetcl - use TclOO but probably very basic (no build and config)
+  * tclpro parser https://github.com/noyesno/TclPro/tree/master/tclparser - is 10-12 years old probably does not support newer syntax. It uses byte indexes for performance. Tcl C-API has parsing command that are both used by the extension.
