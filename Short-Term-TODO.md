@@ -1,4 +1,4 @@
-* improve code completion see [Code Completion]
+* improve code completion see [Code Completion] [Code Completion](Code Completion)
 * add advanced functions to script editor
   * syntax error list
   * show syntax check progress and enable break
