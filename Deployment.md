@@ -1,7 +1,7 @@
 There is some old deployment support but not easy to use and hidden
 * Configuration Map (Object in IDE::SystemConfigMap)
 * Configuration Map Browser
-* Direcotry Deployer (can be lunch from Configuration Map Browser)
+* Directory Deployer (can be lunch from Configuration Map Browser)
 * TclKit Deployer (need ConfigurationMap is plug in)
 
 ## Target Functionality
