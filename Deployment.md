@@ -18,7 +18,7 @@ The user need to
 
 Deploying exe and tclkit is very similar. 
 Following need to be done in background
-* compute required components
+* compute required components (also system components like XOTcl or Tk need to be considered, currently where is no possibility to set Tk dependency, or set system dependencies)
 * create start script (tcl)
 * create start script sh or bat which lunch the start script with tcl interpreter
 * copy xotcl if needed to tclkit
