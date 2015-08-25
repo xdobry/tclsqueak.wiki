@@ -10,10 +10,13 @@
 * build-in procs
  * sub commands
  * options
+* namespaces
+* full named global variables $::name
+* procs with namespace
+
 
 ## Open
 
-* namespaces
 * instance variables (by my instvar, my variable)
 * class defined variables by TclOO
 * code completion based on syntax checker
@@ -24,6 +27,5 @@
 
 ## Design
 
-* Separate code completion logic from editor
 * Prepare separate code completion modules that depends on IntroProxy instance
 
