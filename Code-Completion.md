@@ -13,11 +13,10 @@
 * namespaces
 * full named global variables $::name
 * procs with namespace
-
+* instance variables (by my instvar, my variable)
 
 ## Open
 
-* instance variables (by my instvar, my variable)
 * class defined variables by TclOO
 * code completion based on syntax checker
  * variable referenced object (method completion)
