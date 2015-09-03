@@ -18,6 +18,17 @@ Enable customization.
  - add sqlite connection
  - add xml processing (tdom)
 
+## Creating Application skeleton with some code
+
+- file processing (open dialog, read file)
+- file transforming
+- file displaying
+- graphical with canvas
+- sql access (sqlite)
+- automation (run external programs)
+- text editor (converter)
+- http client (rest)
+
 ## Additional requirements
 
 - the generated code should be readable, commented, structured and clean as hand-written
