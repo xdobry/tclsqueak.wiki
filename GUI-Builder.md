@@ -55,3 +55,24 @@ For grid add also table function
 
 * Look at popular html design tools (table function should be similar to grid)
 * Is sync code and gui processing possible?
+
+## Reuse existing Tcl GUI Builder
+
+There is GUIB developed after SpeTcl available on http://sourceforge.net/p/spectcl/code/HEAD/tree/trunk/
+unfortunately last development with 8.4 (2011) does not run out of the box on 8.6 (and 8.5)
+Probably because of problems with BWidget version.
+
+* SpecTcl is to old (pre 8 code)
+* GUIB uses BWidget (additional dependency) which makes problems. Probably BWidget was chooses because Drag and Drop support.
+
+SpecTcl/GUIB uses grid widget and are quite near on expected functionality. Perhaps could be improved later.
+GUIB uses own project format and can generate tk code.
+It can not recreate from tcl/tk code.
+The special format can be save as method body.
+It supports also BWidget. One need to check what changes was made in BWidget and what was the BWidget version used by GUIB developing.
+The GUIB seems to be single window application. So probably it will be not possible to open multiple windows as in tclsqueak.
+
+How integrate GUIB to tclsquak? Is it external package. Or import all code into tclsqueak structure.
+So it whould be tclsqueak component.
+Can embedded interpreter be used?
+The fork on GUIB is needed or just update in original svn (I would need access to it)
