@@ -69,10 +69,10 @@ SpecTcl/GUIB uses grid widget and are quite near on expected functionality. Perh
 GUIB uses own project format and can generate tk code.
 It can not recreate from tcl/tk code.
 The special format can be save as method body.
-It supports also BWidget. One need to check what changes was made in BWidget and what was the BWidget version used by GUIB developing.
+It supports also BWidget. Guib uses BWidget 1.8.? and current BWidget is 1.9.4.
 The GUIB seems to be single window application. So probably it will be not possible to open multiple windows as in tclsqueak.
 
 How integrate GUIB to tclsquak? Is it external package. Or import all code into tclsqueak structure.
-So it whould be tclsqueak component.
+So it would be tclsqueak component.
 Can embedded interpreter be used?
 The fork on GUIB is needed or just update in original svn (I would need access to it)
