@@ -7,6 +7,8 @@ Enable customization.
 
 - component name (predefined not existing name)
 - class name
+- package name
+- window title
 - oo extension (TclOO or XOTcl, TclOO preferred)
 - check boxes
  - add menu
@@ -43,5 +45,5 @@ Enable customization.
 ## further plans
 
 The generated code should be prepared for possible gui builder.
-Later the gui builder (editor) should be eble to read and modify code.
+Later the gui builder (editor) should be able to read and modify code.
 But the code should be defined as pure tk (possible only limited syntax) in defined fix method.
